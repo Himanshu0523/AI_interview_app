@@ -4,6 +4,13 @@ An AI-powered mock interview application designed to help job seekers practice t
 
 ---
 
+## 🌐 Live Deployments
+
+* 🌐 **Frontend (Vercel):** [https://ai-interview-mujkcuze1-himanshu-satpute-s-projects.vercel.app/](https://ai-interview-mujkcuze1-himanshu-satpute-s-projects.vercel.app/)
+* ⚙️ **Backend (Railway):** [https://aiinterviewapp-production-d325.up.railway.app/docs](https://aiinterviewapp-production-d325.up.railway.app/docs)
+
+---
+
 ## ✨ Features
 
 * 📝 **Resume Parser & Skill Analysis:** Upload your resume to extract key skills and automatically tailor interview questions.
