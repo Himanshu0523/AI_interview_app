@@ -1,5 +1,5 @@
 
-export const API_BASE_URL = import.meta.env.VITE_API_UPI || 'http://localhost:5173/api';
+export const API_BASE_URL = import.meta.env.VITE_API_URL || 'https://aiinterviewapp-production-d325.up.railway.app/api';
 
 export const API_ROUTES = {
     AUTH: {
