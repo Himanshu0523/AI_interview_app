@@ -1,0 +1,317 @@
+Current stage your creation is in: frontend/
+
+frontend/
+│
+├── public/
+│
+├── src/
+│
+│   ├── app/
+│   │   ├── router.jsx
+│   │   ├── App.jsx
+│   │   └── providers.jsx
+│   │
+│   ├── assets/
+│   │   ├── images/
+│   │   ├── icons/
+│   │   └── audio/
+│   │
+│   ├── components/
+│   │   ├── common/
+│   │   │   ├── Button/
+│   │   │   ├── Input/
+│   │   │   ├── Modal/
+│   │   │   ├── Loader/
+│   │   │   └── Navbar/
+│   │   │
+│   │   ├── charts/
+│   │   │   ├── ScoreChart.jsx
+│   │   │   └── PerformanceChart.jsx
+│   │   │
+│   │   └── layout/
+│   │       ├── DashboardLayout.jsx
+│   │       └── InterviewLayout.jsx
+│   │
+│   ├── pages/
+│   │   ├── Landing/
+│   │   │   └── LandingPage.jsx
+│   │   │
+│   │   ├── Auth/
+│   │   │   ├── LoginPage.jsx
+│   │   │   └── RegisterPage.jsx
+│   │   │
+│   │   ├── Dashboard/
+│   │   │   └── DashboardPage.jsx
+│   │   │
+│   │   ├── Interview/
+│   │   │   ├── StartInterviewPage.jsx
+│   │   │   ├── VoiceInterviewPage.jsx
+│   │   │   ├── ResumeInterviewPage.jsx
+│   │   │   └── InterviewResultPage.jsx
+│   │   │
+│   │   ├── Resume/
+│   │   │   └── ResumeUploadPage.jsx
+│   │   │
+│   │   └── Reports/
+│   │       └── ReportPage.jsx
+│   │
+│   ├── features/
+│   │
+│   │   ├── auth/
+│   │   │   ├── api/
+│   │   │   │   └── authApi.js
+│   │   │   │
+│   │   │   ├── hooks/
+│   │   │   │   └── useAuth.js
+│   │   │   │
+│   │   │   ├── store/
+│   │   │   │   └── authStore.js
+│   │   │   │
+│   │   │   └── components/
+│   │   │       ├── LoginForm.jsx
+│   │   │       └── RegisterForm.jsx
+│   │   │
+│   │   ├── interview/
+│   │   │   ├── api/
+│   │   │   │   └── interviewApi.js
+│   │   │   │
+│   │   │   ├── hooks/
+│   │   │   │   ├── useInterview.js
+│   │   │   │   └── useWebSocket.js
+│   │   │   │
+│   │   │   ├── store/
+│   │   │   │   └── interviewStore.js
+│   │   │   │
+│   │   │   ├── services/
+│   │   │   │   ├── microphone.js
+│   │   │   │   ├── recorder.js
+│   │   │   │   └── audioPlayer.js
+│   │   │   │
+│   │   │   └── components/
+│   │   │       ├── InterviewChat.jsx
+│   │   │       ├── QuestionCard.jsx
+│   │   │       ├── AnswerInput.jsx
+│   │   │       ├── VoiceRecorder.jsx
+│   │   │       ├── ScoreCard.jsx
+│   │   │       └── InterviewTimer.jsx
+│   │   │
+│   │   ├── resume/
+│   │   │   ├── api/
+│   │   │   │   └── resumeApi.js
+│   │   │   │
+│   │   │   ├── hooks/
+│   │   │   │   └── useResume.js
+│   │   │   │
+│   │   │   └── components/
+│   │   │       ├── ResumeUploader.jsx
+│   │   │       └── SkillsPreview.jsx
+│   │   │
+│   │   ├── reports/
+│   │   │   ├── api/
+│   │   │   │   └── reportApi.js
+│   │   │   │
+│   │   │   ├── hooks/
+│   │   │   │   └── useReport.js
+│   │   │   │
+│   │   │   └── components/
+│   │   │       ├── ReportCard.jsx
+│   │   │       ├── StrengthsList.jsx
+│   │   │       ├── WeaknessList.jsx
+│   │   │       └── ScoreOverview.jsx
+│   │   │
+│   │   └── analytics/
+│   │       ├── api/
+│   │       ├── hooks/
+│   │       └── components/
+│   │
+│   ├── services/
+│   │   ├── axios.js
+│   │   ├── websocket.js
+│   │   └── storage.js
+│   │
+│   ├── store/
+│   │   ├── rootStore.js
+│   │   └── uiStore.js
+│   │
+│   ├── utils/
+│   │   ├── constants.js
+│   │   ├── helpers.js
+│   │   ├── validators.js
+│   │   └── formatters.js
+│   │
+│   ├── styles/
+│   │   ├── globals.css
+│   │   └── theme.css
+│   │
+│   └── main.jsx
+│
+├── package.json
+│
+└── vite.config.js
+
+
+---------------------------------
+
+
+final creation on frontend folder - 
+src/
+│
+├── app/
+│   ├── App.jsx                # Root application
+│   ├── router.jsx             # All routes
+│   └── providers.jsx          # Context providers
+│
+├── layouts/
+│   ├── MainLayout.jsx         # Navbar + Footer
+│   ├── AuthLayout.jsx         # Login/Register layout
+│   ├── DashboardLayout.jsx    # Dashboard sidebar
+│   └── InterviewLayout.jsx    # Interview screen layout
+│
+├── pages/
+│   ├── HomePage.jsx           # Landing page
+│   ├── LoginPage.jsx          # Login page
+│   ├── RegisterPage.jsx       # Register page
+│   ├── DashboardPage.jsx      # User dashboard
+│   ├── InterviewPage.jsx      # Interview page
+│   ├── ResumePage.jsx         # Resume upload page
+│   ├── ReportPage.jsx         # Interview report
+│   ├── ProfilePage.jsx        # User profile
+│   ├── SettingsPage.jsx       # User settings
+│   └── NotFoundPage.jsx       # 404 page
+│
+├── features/
+│
+│   ├── auth/
+│   │
+│   │   ├── api/
+│   │   │   ├── login.js           # Login API
+│   │   │   ├── register.js        # Register API
+│   │   │   └── logout.js          # Logout API
+│   │   │
+│   │   ├── components/
+│   │   │   ├── LoginForm.jsx      # Login form
+│   │   │   └── RegisterForm.jsx   # Register form
+│   │   │
+│   │   └── store/
+│   │       └── authStore.js       # Auth state
+│
+│   ├── interview/
+│   │
+│   │   ├── api/
+│   │   │   ├── startInterview.js  # Start interview
+│   │   │   ├── nextQuestion.js    # Next question
+│   │   │   └── endInterview.js    # End interview
+│   │   │
+│   │   ├── components/
+│   │   │   ├── InterviewRoom.jsx
+│   │   │   ├── QuestionCard.jsx
+│   │   │   ├── AnswerInput.jsx
+│   │   │   ├── InterviewTimer.jsx
+│   │   │   └── ProgressBar.jsx
+│   │   │
+│   │   ├── hooks/
+│   │   │   └── useInterview.js
+│   │   │
+│   │   └── store/
+│   │       └── interviewStore.js
+│
+│   ├── speech/
+│   │
+│   │   ├── api/
+│   │   │   ├── transcribeAudio.js
+│   │   │   └── synthesizeAudio.js
+│   │   │
+│   │   ├── components/
+│   │   │   ├── MicrophoneButton.jsx
+│   │   │   ├── AudioPlayer.jsx
+│   │   │   └── RecordingIndicator.jsx
+│   │   │
+│   │   └── hooks/
+│   │       └── useRecorder.js
+│
+│   ├── resume/
+│   │
+│   │   ├── api/
+│   │   │   └── uploadResume.js
+│   │   │
+│   │   ├── components/
+│   │   │   ├── ResumeUploader.jsx
+│   │   │   ├── ResumePreview.jsx
+│   │   │   └── SkillTags.jsx
+│   │   │
+│   │   └── store/
+│   │       └── resumeStore.js
+│
+│   ├── reports/
+│   │
+│   │   ├── api/
+│   │   │   └── getReport.js
+│   │   │
+│   │   ├── components/
+│   │   │   ├── ScoreCard.jsx
+│   │   │   ├── StrengthPanel.jsx
+│   │   │   ├── WeaknessPanel.jsx
+│   │   │   └── RecommendationPanel.jsx
+│   │   │
+│   │   └── store/
+│   │       └── reportStore.js
+│
+├── shared/
+│
+│   ├── ui/
+│   │   ├── Button.jsx         # Reusable button
+│   │   ├── Input.jsx          # Reusable input
+│   │   ├── Select.jsx         # Reusable select
+│   │   ├── Modal.jsx          # Reusable modal
+│   │   ├── Loader.jsx         # Loading spinner
+│   │   └── Card.jsx           # Generic card
+│   │
+│   ├── components/
+│   │   ├── Navbar.jsx         # Navigation bar
+│   │   ├── Sidebar.jsx        # Sidebar
+│   │   ├── Footer.jsx         # Footer
+│   │   └── EmptyState.jsx     # Empty state UI
+│
+├── services/
+│
+│   ├── api/
+│   │   ├── axiosClient.js     # Axios setup
+│   │   ├── authApi.js         # Auth APIs
+│   │   ├── interviewApi.js    # Interview APIs
+│   │   ├── resumeApi.js       # Resume APIs
+│   │   └── reportApi.js       # Report APIs
+│   │
+│   └── websocket/
+│       └── websocketClient.js # WebSocket connection
+│
+├── store/
+│   ├── authStore.js           # Global auth state
+│   ├── interviewStore.js      # Interview state
+│   ├── resumeStore.js         # Resume state
+│   ├── reportStore.js         # Report state
+│   └── uiStore.js             # UI state
+│
+├── hooks/
+│   ├── useDebounce.js
+│   ├── useLocalStorage.js
+│   └── useWebSocket.js
+│
+├── utils/
+│   ├── tokenManager.js        # JWT handling
+│   ├── scoreCalculator.js     # Score utilities
+│   ├── validators.js          # Validation helpers
+│   └── dateFormatter.js       # Date formatting
+│
+├── constants/
+│   ├── apiRoutes.js           # API endpoints
+│   ├── appConfig.js           # App config
+│   └── interviewLevels.js     # Interview levels
+│
+├── assets/
+│   ├── images/
+│   ├── icons/
+│   └── animations/
+│
+├── index.css                  # Tailwind imports
+└── main.jsx                   # React entry point
+
